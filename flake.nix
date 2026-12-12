@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    gufo-engine.url = "github:twstagg/gufo?ref=feat/q8-reranker-pr";
+    gufo-engine.url = "github:twstagg/gufo?ref=feat/q8-reranker-pr-v2";
   };
 
   outputs =
